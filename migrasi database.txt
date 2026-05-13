@@ -1,0 +1,9 @@
+-- migrasi database 
+php artisan migrate
+
+-- integrasi front end
+npm.cmd run dev
+
+-- refresh migrate (opsional)
+php artisan db:seed
+php artisan migrate:fresh --seed
